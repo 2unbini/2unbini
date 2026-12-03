@@ -26,15 +26,16 @@
 
 [Explore the project →](https://github.com/2unbini/Tikitaka-web)
 
-### 02 / [Do Instead](https://github.com/2unbini/do-instead)
+### 02 / [Happy BirthDonay!](https://github.com/2unbini/happy-birthday-to-us)
 
-**AI mobile app · Prototype**
+**Donation web project · Backend**
 
-Flutter로 구현한 AI 대화 및 활동 제안 앱 프로토타입입니다. 채팅, 대시보드, 온보딩 등 모바일 사용자 흐름과 데이터 연동을 실험했습니다.
+생일을 기념해 기부할 수 있는 서비스의 기획, DB 설계 및 API 개발을 담당했습니다.
 
-`Flutter` `Dart` `Riverpod` `Gemini` `Firebase`
+`Python` `Flask` `MySQL` `AWS`
 
-[View source →](https://github.com/2unbini/do-instead)
+[Related project repository →](https://github.com/2unbini/happy-birthday-to-us)  
+<sub>공개 저장소에는 Flutter 초기 프로젝트가 남아 있으며, 백엔드 구현 소스는 포함되어 있지 않습니다.</sub>
 
 ### 03 / [행복저금통](https://apps.apple.com/kr/app/id1618732744)
 
@@ -46,13 +47,15 @@ Flutter로 구현한 AI 대화 및 활동 제안 앱 프로토타입입니다. �
 
 [App Store →](https://apps.apple.com/kr/app/id1618732744)
 
-### 04 / Happy BirthDonay!
+### 04 / [Do Instead](https://github.com/2unbini/do-instead)
 
-**Donation web project · Backend**
+**AI mobile app · Digital wellbeing · MVP prototype**
 
-생일을 기념해 기부할 수 있는 서비스의 기획, DB 설계 및 API 개발을 담당했습니다.
+SNS와 숏폼에 소비하는 시간을 독서, 운동, 휴식 등 원하는 활동으로 전환하도록 돕는 AI 습관 코치입니다. 대화형 온보딩, Gemini 기반 활동 제안과 대안 요청, 활동 완료 상태 및 Firestore 대화 기록을 구현했습니다.
 
-`Python` `Flask` `MySQL` `AWS`
+`Flutter` `Dart` `Riverpod` `Gemini` `Firebase`
+
+[View source →](https://github.com/2unbini/do-instead)
 
 ---
 
